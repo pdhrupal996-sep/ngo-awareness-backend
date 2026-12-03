@@ -23,7 +23,7 @@ import com.ngo.service.RegisterUserService;
 
 @RestController
 @RequestMapping("/api/registeruser")
-@CrossOrigin(origins = "https://ngoawarenessfrontend-meyv.vercel.app")
+@CrossOrigin(origins = "http://localhost:5174")
 public class UserController {
 
     @Autowired

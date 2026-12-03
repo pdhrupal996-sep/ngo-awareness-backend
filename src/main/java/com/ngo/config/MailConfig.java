@@ -1,3 +1,4 @@
+
 package com.ngo.config;
 
 import org.springframework.beans.factory.annotation.Value;
@@ -11,38 +12,34 @@ import java.util.Properties;
 @Configuration
 public class MailConfig {
 
-    @Value("${MAIL_HOST:smtp.gmail.com}")
+    @Value("${spring.mail.host}")
     private String mailHost;
 
-    @Value("${MAIL_PORT:465}")
+    @Value("${spring.mail.port}")
     private int mailPort;
 
-    @Value("${MAIL_USERNAME}")
+    @Value("${spring.mail.username}")
     private String mailUsername;
 
-    @Value("${MAIL_PASSWORD}")
+    @Value("${spring.mail.password}")
     private String mailPassword;
 
     @Bean
     public JavaMailSender javaMailSender() {
+
         JavaMailSenderImpl mailSender = new JavaMailSenderImpl();
+
         mailSender.setHost(mailHost);
         mailSender.setPort(mailPort);
         mailSender.setUsername(mailUsername);
         mailSender.setPassword(mailPassword);
 
         Properties props = mailSender.getJavaMailProperties();
+
         props.put("mail.transport.protocol", "smtp");
         props.put("mail.smtp.auth", "true");
-        
-        // SSL socket connection for Port 465
-        props.put("mail.smtp.ssl.enable", "true");
-        props.put("mail.smtp.starttls.enable", "false");
-        props.put("mail.smtp.socketFactory.port", "465");
-        props.put("mail.smtp.socketFactory.class", "javax.net.ssl.SSLSocketFactory");
-        props.put("mail.smtp.socketFactory.fallback", "false");
-        
-        // Timeout Settings
+        props.put("mail.smtp.starttls.enable", "true");
+
         props.put("mail.smtp.connectiontimeout", "10000");
         props.put("mail.smtp.timeout", "10000");
         props.put("mail.smtp.writetimeout", "10000");

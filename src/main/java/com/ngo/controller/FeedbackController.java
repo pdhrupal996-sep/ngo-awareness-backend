@@ -10,7 +10,7 @@ import com.ngo.service.FeedbackService;
 
 @RestController
 @RequestMapping("/api/feedback")
-@CrossOrigin(origins = "https://ngoawarenessfrontend-meyv.vercel.app")
+@CrossOrigin(origins = "http://localhost:5174")
 public class FeedbackController {
 
     @Autowired

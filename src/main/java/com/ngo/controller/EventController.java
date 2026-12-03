@@ -13,7 +13,7 @@ import com.ngo.service.EventService;
 @RestController
 @RequestMapping("/api/events")
 @CrossOrigin(
-    origins = "https://ngoawarenessfrontend-meyv.vercel.app",
+    origins = "http://localhost:5174",
     methods = {
         RequestMethod.GET,
         RequestMethod.POST,

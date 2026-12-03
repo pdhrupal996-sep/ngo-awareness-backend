@@ -19,7 +19,7 @@ import com.ngo.service.PDFService;
 
 @RestController
 @RequestMapping("/api/pdf")
-@CrossOrigin(origins="https://ngoawarenessfrontend-meyv.vercel.app")
+@CrossOrigin(origins="http://localhost:5174")
 public class PDFController {
 
 

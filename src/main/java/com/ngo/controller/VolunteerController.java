@@ -10,7 +10,7 @@ import com.ngo.service.VolunteerService;
 
 @RestController
 @RequestMapping("/api/volunteers")
-@CrossOrigin(origins = "https://ngoawarenessfrontend-meyv.vercel.app")
+@CrossOrigin(origins = "http://localhost:5174")
 public class VolunteerController {
 
     @Autowired

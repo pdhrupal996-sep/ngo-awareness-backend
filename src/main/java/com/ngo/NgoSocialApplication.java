@@ -18,8 +18,8 @@ public class NgoSocialApplication {
         return new WebMvcConfigurer() {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
-                registry.addMapping("/**") // બધા API endpoints માટે
-                        .allowedOrigins("*") // Vercel સહિત તમામ ડોમેનમાંથી રિક્વેસ્ટ અલાઉ કરશે
+                registry.addMapping("/**") 
+                        .allowedOrigins("*") 
                         .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                         .allowedHeaders("*");
             }

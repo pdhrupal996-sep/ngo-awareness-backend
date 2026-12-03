@@ -10,7 +10,7 @@ import com.ngo.service.CampaignService;
 
 @RestController
 @RequestMapping("/api/campaigns")
-@CrossOrigin(origins = "https://ngoawarenessfrontend-meyv.vercel.app")
+@CrossOrigin(origins = "http://localhost:5174")
 public class CampaignController {
 
     @Autowired
